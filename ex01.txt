@@ -1,0 +1,11 @@
+<html>
+<head>
+<title><br> "scripted"</br></title>
+</head>
+<hr></hr>
+<center><img src="C:\24SBCS070\puppy.jpg">
+<body>
+abcdef ghijklmnop qrstuvw xyz zyxwvutsrqponmlkjihgfedcba
+abcd efghi jklmn opqrst uvwxyz
+</body>
+</html>
