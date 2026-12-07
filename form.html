@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+<h1>STUDENT REGISTRATION FORM</h1>
+
+<form>
+<table border="2" cellpadding="5" cellspacing="2">
+
+<tr>
+    <td colspan="2"><b>Personal Information</b></td>
+</tr>
+
+<tr>
+    <td>First Name:</td>
+    <td><input type="text" name="fname"></td>
+</tr>
+
+<tr>
+    <td>Last Name:</td>
+    <td><input type="text" name="lname"></td>
+</tr>
+
+<tr>
+    <td>Email Address:</td>
+    <td><input type="email" name="email"></td>
+</tr>
+
+<tr>
+    <td>Phone Number:</td>
+    <td><input type="tel" name="phone"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth:</td>
+    <td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+    <td>Gender:</td>
+    <td>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>Address:</td>
+    <td><textarea name="address" rows="4" cols="40"></textarea></td>
+</tr>
+
+<tr>
+    <td>Courses Interested in:</td>
+    <td>
+        <input type="checkbox" name="course" value="CS"> Computer Science<br>
+        <input type="checkbox" name="course" value="IT"> Information Technology<br>
+        <input type="checkbox" name="course" value="DS"> Data Science<br>
+        <input type="checkbox" name="course" value="AI"> Artificial Intelligence<br>
+        <input type="checkbox" name="course" value="Cyber"> Cyber Security<br>
+        <input type="checkbox" name="course" value="Other"> Other:
+        <input type="text" name="other">
+    </td>
+</tr>
+
+<tr>
+    <td>Year of Study:</td>
+    <td>
+        <input type="radio" name="year" value="1st"> 1st Year<br>
+        <input type="radio" name="year" value="2nd"> 2nd Year<br>
+        <input type="radio" name="year" value="3rd"> 3rd Year<br>
+        <input type="radio" name="year" value="4th"> 4th Year
+    </td>
+</tr>
+
+<tr>
+    <td>Department:</td>
+    <td>
+        <select name="department">
+            <option>-- Select Department --</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Upload Photo:</td>
+    <td>
+        <input type="file" name="photo" accept="image/png,image/jpeg">
+        <br>(JPG, PNG up to 2MB)
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2"><b>Account Information</b></td>
+</tr>
+
+<tr>
+    <td>Username:</td>
+    <td><input type="text" name="username"></td>
+</tr>
+
+<tr>
+    <td>Password:</td>
+    <td><input type="password" name="password"></td>
+</tr>
+
+<tr>
+    <td>Confirm Password:</td>
+    <td><input type="password" name="confirm"></td>
+</tr>
+
+<tr>
+    <td colspan="2">
+        <input type="checkbox" name="terms">
+        I agree to the Terms and Conditions and Privacy Policy.
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2">
+        <input type="submit" value="Submit Registration">
+        <input type="reset" value="Reset Form">
+        <input type="button" value="Custom Button">
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2">
+        Already have an account?
+        <a href="#">Login here</a>
+    </td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>
